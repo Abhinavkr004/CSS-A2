@@ -1,0 +1,203 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.box,.box1,.box2{
+    position: absolute;
+}
+.cd{
+    height:100%;
+    width:99%;
+    border:10px solid yellow;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+img{
+    width: 100%;
+    display: block;
+}
+.box{
+    top:20px;
+    left:20px;
+    margin:20px;
+    padding:30px;
+    /* position: absolute; */
+    top: 10px;
+    border:9px solid red;
+    border-radius: 40px;
+    width:300px;
+    height:110px;
+    background-color: black;
+    color: white;
+}
+.box1{
+    margin: 20px;
+    padding: 30px;
+    top:20px;
+    border:9px solid red;
+    background-color: black;
+    color: white;
+    border-radius: 40px;
+    width:500px;
+    height:40px;
+}
+.box2{
+    margin: 20px;
+    padding: 30px;
+    top: 20px;
+    right:20px;
+    border:9px solid red;
+    background-color: black;
+    color: white;
+    border-radius: 40px;
+    width:300px;
+    height:110px;
+}
+.segment{
+    height: 450px;
+    top:400px;
+    left: 0px;
+    width: 450px;
+    position: absolute;
+    border: 8px solid gray;
+    border-radius: 50%;
+    display: flex;
+    background-color: rgb(70, 160, 160);
+    flex-direction: column;
+    justify-content: center;
+    gap:20px;
+    padding:10px;
+}
+.len{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+.txt{
+    font-weight: 100;
+    font-size: 25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    justify-content: center;
+    text-align: center;
+    text-decoration: underline;
+}
+.seg{
+    font-size:25px;
+    text-decoration: underline;
+    font-weight: 900;
+    text-align: center;
+}
+.form{
+    position: absolute;
+    width: 535px;
+    height: 700px;
+    border: 8px dashed red;
+    top:250px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ragister{
+    font-weight: 900;
+    color:red;
+    font-size: 40px;
+    padding: 25px;
+    text-align: center;
+}
+
+.dob,.info1,.info2,.btn,.rst,.first,.last,.age,.email{
+    color: red;
+    text-align: center;
+    font-weight: 800;
+    font-size: large;
+}
+.menu{
+    position: absolute;
+    bottom: 480px;
+    padding: 20px;
+    border: 9px solid red;
+    color: white;
+    width: 420px;
+    height: 75px;
+    background-color: black;
+    text-align: center;
+    font-size: 50px;
+    border-radius: 50px;
+}
+.footer1{
+    position: absolute;
+    top:1200px;
+    left:20px;
+    border: 2px solid black;
+    height:180px;
+    width: 300px;
+    background-color: aqua;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    border-radius: 30px;
+}
+.footer2{
+    position: absolute;
+    top:1200px;
+    left:600px;
+    border: 2px solid black;
+    height:180px;
+    width: 300px;
+    background-color: aqua;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    border-radius: 30px;
+}
+.footer3{
+    position: absolute;
+    top:1200px;
+    left:1200px;
+    border: 2px solid black;
+    height:180px;
+    width: 300px;
+    background-color: aqua;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    border-radius: 30px;
+}
+
+.footer4{
+    position: absolute;
+    top:1200px;
+    left:1200px;
+    border: 2px solid black;
+    height:180px;
+    width: 300px;
+    background-color: aqua;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    border-radius: 30px;
+}
+.start{
+    height: 35px;
+    text-align: center;
+    margin-top: 18px;
+    color: blue;
+    font-weight: 800;
+    font-size: 25px;
+}
+.whole{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul{
+    padding-left: 50px;
+    margin-top:20px;
+    padding-bottom: 10px;
+    color: blue;
+}
